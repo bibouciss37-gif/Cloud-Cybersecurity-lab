@@ -1,0 +1,27 @@
+
+# ==========================================
+# Linux Firewall - iptables
+# Projet : Cloud-Cybersecurity-lab
+# ==========================================
+
+*filter
+
+# Politiques par défaut
+:INPUT DROP [0:0]
+:FORWARD DROP [0:0]
+:OUTPUT ACCEPT [0:0]
+
+# Autoriser le trafic local
+-A INPUT -i lo -j ACCEPT
+
+# Autoriser les connexions établies et associées
+-A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+-A OUTPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+
+# Autoriser SSH depuis Kali Linux
+-A INPUT -p tcp -s 192.168.10.61 --dport 22 -m conntrack --ctstate NEW -j ACCEPT
+
+# Autoriser HTTP
+-A INPUT -p tcp --dport 80 -m conntrack --ctstate NEW -j ACCEPT
+
+COMMIT
