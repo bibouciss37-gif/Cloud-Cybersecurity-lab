@@ -18,7 +18,7 @@ Ce dépôt me permet de mettre en pratique mes connaissances, de documenter mes 
 |---|---|
 | Administration système | Linux, gestion des utilisateurs, permissions, services et stockage |
 | Réseaux | VLAN, routage, filtrage, ACL, OSPF, RIP |
-| Services réseau | DNS, FTP, LDAP |
+| Services réseau | DNS, FTP, LDAP, APACHE |
 | Cybersécurité | Pare-feu, durcissement système, IDS/IPS, analyse de trafic |
 | Stockage | RAID 1, LVM, gestion des partitions et analyse de pannes |
 | Cloud & DevOps | Docker, conteneurisation, reverse proxy et virtualisation |
