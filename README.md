@@ -1,42 +1,83 @@
-# Cloud-Cybersecurity-lab
+# Cloud & Cybersecurity Lab
 
-Notes et configurations de mon homelab — Cloud & Cybersécurité.
+**Laboratoire personnel dédié à l'administration système, aux réseaux, à la cybersécurité et aux technologies Cloud & DevOps.**
+
+Bienvenue sur mon dépôt GitHub ! Vous trouverez ici mes travaux pratiques, projets techniques, configurations et expérimentations réalisés dans un environnement de laboratoire virtualisé.
 
 ## À propos
 
-Je suis étudiant en Cloud et Cybersécurité. Ce dépôt regroupe mes travaux pratiques, configurations et expériences réalisées dans un environnement de laboratoire virtuel.
+Je suis étudiant en **Licence 2 Infrastructure Cloud & Cybersécurité** à BEM Tech.
 
-## Domaines étudiés
+À travers ce laboratoire personnel, je développe mes compétences techniques en administration Linux, infrastructures réseau, sécurisation des systèmes et technologies Cloud & DevOps.
 
-- Administration Linux
-- Réseaux informatiques
-- Sécurisation des services
-- Services réseau
-- Stockage et gestion des disques
-- Dépannage et analyse de pannes
+Ce dépôt me permet de mettre en pratique mes connaissances, de documenter mes réalisations et de progresser à travers des projets concrets.
 
-## Projets réalisés
+## Domaines de compétences
 
-| Projet | Description |
+| Domaine | Technologies et notions étudiées |
 |---|---|
-| `dns-bind9` | Configuration d'un serveur DNS avec BIND9 |
-| `ftp-vsftpd` | Installation et configuration d'un serveur FTP |
-| `openldap` | Configuration d'un annuaire LDAP |
-| `raid1-lvm` | Mise en place de RAID 1 et LVM |
-| `raid1-panne` | Simulation et analyse d'une panne RAID 1 |
+| Administration système | Linux, gestion des utilisateurs, permissions, services et stockage |
+| Réseaux | VLAN, routage, filtrage, ACL, OSPF, RIP |
+| Services réseau | DNS, FTP, LDAP |
+| Cybersécurité | Pare-feu, durcissement système, IDS/IPS, analyse de trafic |
+| Stockage | RAID 1, LVM, gestion des partitions et analyse de pannes |
+| Cloud & DevOps | Docker, conteneurisation, reverse proxy et virtualisation |
+| Analyse forensique | Wireshark, Autopsy, Volatility, FTK Imager |
 
-## Environnement de travail
+## Projets et laboratoires
 
-- Linux
-- Ubuntu Server
+### Administration Linux
+- [Administration Linux et gestion des accès](administration-linux-acces/)
+
+### Réseaux informatiques
+- [VLAN, routage et filtrage réseau](reseaux-vlan-routage-filtrage/)
+
+### Services réseau
+- [Serveur DNS avec BIND9](dns-bind9/)
+- [Serveur FTP avec vsftpd](ftp-vsftpd/)
+- [Annuaire centralisé avec OpenLDAP](openldap/)
+
+### Stockage et gestion des disques
+- [Configuration RAID 1 et LVM](raid1-lvm/)
+- [Simulation et analyse d'une panne RAID 1](raid1-panne/)
+
+## Environnement technique
+
+**Systèmes d'exploitation**
+- Ubuntu Server / Ubuntu Desktop
 - Rocky Linux
 - Kali Linux
-- VirtualBox
 
-## Objectif
+**Virtualisation et conteneurisation**
+- Oracle VirtualBox
+- Docker
 
-Développer mes compétences pratiques en administration système, réseaux et cybersécurité, tout en documentant mes apprentissages.
+**Outils réseau et sécurité**
+- Wireshark
+- Nmap
+- Burp Suite
+- iptables
+- OPNsense
+
+**Outils d'analyse forensique**
+- Autopsy
+- Volatility
+- FTK Imager
+- DB Browser
+
+## Méthodologie
+
+Chaque laboratoire a pour objectif de présenter :
+- Le contexte et les objectifs techniques.
+- L'architecture et l'environnement utilisés.
+- Les configurations et manipulations réalisées.
+- Les tests de fonctionnement.
+- Les difficultés rencontrées et les solutions apportées.
+
+## Objectifs
+
+Continuer à développer mes compétences en **Infrastructure Cloud, Administration Linux, Réseaux et Cybersécurité**, à travers des projets pratiques et une démarche d'apprentissage continu.
 
 ---
 
-*Les manipulations présentées sont réalisées dans un environnement de laboratoire autorisé.*
+**Note :** Les manipulations et expérimentations présentées dans ce dépôt sont réalisées dans un environnement de laboratoire personnel et autorisé.
